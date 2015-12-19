@@ -2,7 +2,12 @@
 
 This Wiki will include some online resources for VR application development. The applications are based on Samsung's GearVRf framework and Oculus mobile SDK.
 
+### Gallery
+![Latest Model Loading Sample](https://github.com/danke-sra/GearVRf/blob/master/GVRf/Sample/gvrjassimpmodelloader/demo-screenshot.png)
+Latest model loading sample, featuring skeletal animation, multipart model loading (OBJ+MTL), multiple model formats (Collada, 3DS and OBJ), and custom texture decoder (TGA), local and network model loading.
+
 ### Recent framework mods
+* Custom FileIO wrapper and custom texture loader. See [demo page here](https://github.com/danke-sra/GearVRf/tree/master/GVRf/Sample/gvrjassimpmodelloader).
 * Skeletal animation support. Fastest animation engine in all open-source solutions based on Assimp. [Demo source here.] (https://github.com/danke-sra/GearVRf/tree/master/GVRf/Sample/gvrjassimpmodelloader)<br>
 * Loading and playing keyframe animations from FBX and Collada files.<br>
 * Enhanced model loading from SDCard, Network and Android assets. Automatically loads multipart models (FBX, OBJ, etc) and textures from the same location.<br>
